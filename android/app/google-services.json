@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423823039327",
+    "project_id": "tokolokal-uas",
+    "storage_bucket": "tokolokal-uas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423823039327:android:1742434c6b93fbbf11f4ea",
+        "android_client_info": {
+          "package_name": "com.example.tugas_uts_ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJxCLkKRhZ_9CBgLwI6ulQnvIyacaW9gE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
